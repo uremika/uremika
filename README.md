@@ -15,7 +15,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/uremika/uremika/output/pacman-contribution-graph-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/uremika/uremika/output/pacman-contribution-graph.svg" />
-  <img src="https://raw.githubusercontent.com/uremika/uremika/output/pacman-contribution-graph.svg" alt="Pac-Man contribution animation" width="100%" />
+  <img src="https://raw.githubusercontent.com/dazeyuratama/dazeyuratama/output/pacman-contribution-graph.svg" alt="Pac-Man contribution animation" width="100%" />
 </picture>
 
 </div>
